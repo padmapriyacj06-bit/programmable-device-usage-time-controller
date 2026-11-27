@@ -1,0 +1,10 @@
+S.No,Component,Specification / Value,Role
+1,8051 Microcontroller,AT89S51 / AT89C51 / AT89C52,Central timer controller and peripheral interface
+2,16x2 LCD Display,LM016L,Displays configured limit and countdown status
+3,Relay Module,5V SPDT Relay + BC547 NPN Driver,Switches connected load ON/OFF
+4,Push Buttons,4x Tactile + Power + Reset,+1m / +10m / Start / Reset / Power controls
+5,Crystal Oscillator,11.0592 MHz,System clock source for Timer 0 accuracy
+6,Capacitors,2x 22 pF + 1x 10 uF,Crystal load capacitors and power-on reset
+7,Resistors & Pull-ups,10 kOhm + RESPACK-8,Port 0 pull-ups, button pull-ups, RST and Q1 base
+8,Potentiometer,10 kOhm variable,16x2 LCD contrast adjustment
+9,Power Supply,9V Battery + 5V Voltage Regulator,Regulated 5V supply for MCU, LCD, and relay

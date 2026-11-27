@@ -1,0 +1,29 @@
+# Keil uVision & C51 build artifacts
+*.OBJ
+*.LST
+*.HEX
+*.M51
+*.lnp
+*.plg
+*.build_log.htm
+*.uvgui.*
+*.uvopt
+*.bak
+Objects/
+Listings/
+
+# SDCC build artifacts
+*.asm
+*.rel
+*.rst
+*.sym
+*.ihx
+*.lk
+*.map
+*.mem
+
+# IDE & OS files
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
