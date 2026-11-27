@@ -2,7 +2,7 @@
 
 An 8051-microcontroller-based programmable countdown time controller that regulates how long an electrical appliance remains powered ON, displaying real-time status on a **16×2 LCD** and automatically cutting off power via a **5V relay module** once the configured duration expires.
 
-> **B.Tech Mini Project (March 2025)** — Department of Electronics and Communication Engineering, **NSS College of Engineering, Palakkad**.
+> **Course Project — Computer Architecture and Microcontroller (March 2025)** — Department of Electronics and Communication Engineering, **NSS College of Engineering, Palakkad**.
 
 ---
 
