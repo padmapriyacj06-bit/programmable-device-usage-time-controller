@@ -1,6 +1,6 @@
-# Programmable Device Usage Timer Controller
+# Programmable Device Usage Time Controller
 
-An 8051-microcontroller-based programmable countdown timer controller that regulates how long an electrical appliance remains powered ON, displaying real-time status on a **16×2 LCD** and automatically cutting off power via a **5V relay module** once the configured duration expires.
+An 8051-microcontroller-based programmable countdown time controller that regulates how long an electrical appliance remains powered ON, displaying real-time status on a **16×2 LCD** and automatically cutting off power via a **5V relay module** once the configured duration expires.
 
 > **B.Tech Mini Project (March 2025)** — Department of Electronics and Communication Engineering, **NSS College of Engineering, Palakkad**.
 
@@ -19,6 +19,16 @@ Leaving household or industrial equipment running unattended wastes energy and p
 
 ---
 
+## Hardware Prototype
+
+<p align="center">
+  <img src="docs/images/hardware-prototype.jpg" alt="Programmable Device Usage Time Controller Hardware Prototype" width="520" />
+  <br />
+  <em>Working breadboard/perfboard prototype showing the 16×2 LCD ("Time's Up! / Device Disabled"), push-button keypad, contrast potentiometer, and 5V relay module</em>
+</p>
+
+---
+
 ## System Architecture
 
 ```mermaid
@@ -34,7 +44,9 @@ flowchart LR
 
 ---
 
-## Pin Configuration
+## Circuit Diagram & Pin Configuration
+
+![Proteus Circuit Diagram](docs/images/circuit-diagram.jpg)
 
 | Signal / Module | 8051 Pin | Direction | Description |
 | :--- | :--- | :--- | :--- |
@@ -71,10 +83,13 @@ See [docs/hardware-and-circuit.md](docs/hardware-and-circuit.md) and [hardware/b
 ## Repository Structure
 
 ```text
-programmable-device-usage-timer-controller/
+programmable-device-usage-time-controller/
 ├── firmware/
-│   └── main.c                         # Embedded C (8051 / Keil C51) timer firmware
+│   └── main.c                         # Embedded C (8051 / Keil C51) time controller firmware
 ├── docs/
+│   ├── images/
+│   │   ├── circuit-diagram.jpg        # Proteus circuit schematic
+│   │   └── hardware-prototype.jpg     # Real-world breadboard/perfboard prototype
 │   └── hardware-and-circuit.md        # Pinout, clock/reset network, and relay driver notes
 ├── hardware/
 │   └── bill-of-materials.csv          # Hardware components list
@@ -88,7 +103,7 @@ programmable-device-usage-timer-controller/
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/padmapriyacj06-bit/programmable-device-usage-timer-controller.git
+   git clone https://github.com/padmapriyacj06-bit/programmable-device-usage-time-controller.git
    ```
 2. Open **Keil µVision** (or another C51-compatible toolchain), create a target for **AT89C51 / AT89S51 / AT89C52** at `11.0592 MHz`, and add `firmware/main.c`.
 3. Build the `.hex` file and flash it to the microcontroller (or load the `.hex` file into **Proteus** for simulation).
